@@ -1,0 +1,53 @@
+{
+  "spec_version": "1.2",
+  "carrier": {
+    "width": 512,
+    "height": 512,
+    "default_format": "PNG",
+    "supported_lossless_formats": ["PNG", "TIFF"],
+    "dct_delta": 28.0,
+    "dct_coeff_a": [2, 3],
+    "dct_coeff_b": [3, 2],
+    "staged_path_a_redundancy": 3,
+    "staged_path_b_redundancy": 7
+  },
+  "framing": {
+    "path_b": {
+      "struct_fmt": ">HHH14sI8s",
+      "total_bits": 256,
+      "total_bytes": 32,
+      "magic_hex": "0x4753",
+      "payload_bytes": 14,
+      "crc_bytes": 4,
+      "rs_parity_bytes": 8,
+      "max_symbol_errors": 4,
+      "max_erasures": 8
+    },
+    "path_a": {
+      "struct_fmt": ">H80sI10s",
+      "gross_bytes": 96,
+      "net_bytes": 80,
+      "link_tag_bytes": 2,
+      "crc_bytes": 4,
+      "rs_parity_bytes": 10,
+      "max_symbol_errors": 5,
+      "max_erasures": 10
+    },
+    "erasure_tau": 1e-6
+  },
+  "adapters": {
+    "path_a_psyduck": {
+      "allowed_depths": [1, 2, 3],
+      "default_depth": 1,
+      "precision": "FP32",
+      "weights_path": null,
+      "fallback_to_baseline": true
+    },
+    "path_b_latent": {
+      "allowed_models": ["RoSteALS", "VINE"],
+      "default_model": "RoSteALS",
+      "weights_path": null,
+      "fallback_to_baseline": true
+    }
+  }
+}

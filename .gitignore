@@ -1,16 +1,34 @@
-# Python bytecode and caches
+# Generated outputs and local artifacts
+artifacts/
+*.png
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.webp
+*.ico
+*.csv
+
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
 .pytest_cache/
-
-# Virtual environments and packaging output
 .venv/
 venv/
-build/
-dist/
-*.egg-info/
+.mypy_cache/
+.ruff_cache/
 
 # Scratch artifacts
 scratch/
 *.scratch
 *.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
