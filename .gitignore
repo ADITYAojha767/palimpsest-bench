@@ -1,0 +1,29 @@
+# Generated outputs and local artifacts
+artifacts/
+*.png
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.webp
+*.ico
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.venv/
+venv/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

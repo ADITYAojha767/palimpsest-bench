@@ -1,0 +1,21 @@
+{
+  "spec_version": "1.2",
+  "attacks": [
+    {"name": "none", "kind": "png_lossless"},
+    {"name": "tiff_lossless", "kind": "tiff_lossless"},
+    {"name": "jpeg_q95", "kind": "jpeg", "quality": 95},
+    {"name": "jpeg_q85", "kind": "jpeg", "quality": 85},
+    {"name": "jpeg_q75", "kind": "jpeg", "quality": 75},
+    {"name": "jpeg_q60", "kind": "jpeg", "quality": 60},
+    {"name": "webp_q85", "kind": "webp", "quality": 85},
+    {"name": "crop_5", "kind": "crop_pad", "fraction": 0.05},
+    {"name": "crop_10", "kind": "crop_pad", "fraction": 0.10},
+    {"name": "crop_resize_5", "kind": "crop_resize", "fraction": 0.05},
+    {"name": "crop_resize_10", "kind": "crop_resize", "fraction": 0.10},
+    {"name": "resize_256_512", "kind": "resize_roundtrip", "intermediate": 256}
+  ],
+  "negative_controls": [
+    "wrong_key",
+    "unwatermarked"
+  ]
+}
