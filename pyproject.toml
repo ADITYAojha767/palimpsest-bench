@@ -3,10 +3,9 @@ requires = ["setuptools>=68.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "palimpsest-codec"
-version = "1.2.0"
-description = "Palimpsest / palimpsest-codec v1.2 — framed, erasure-aware 512x512 steganography benchmark harness"
-readme = "README.md"
+name = "palimpsest-bench"
+version = "0.1.0"
+description = "Research and validation harness for Palimpsest v1.2"
 requires-python = ">=3.11"
 dependencies = [
     "numpy>=1.26",

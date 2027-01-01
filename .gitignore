@@ -22,6 +22,11 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
+# Scratch artifacts
+scratch/
+*.scratch
+*.tmp
+
 # OS / Editor
 .DS_Store
 Thumbs.db
